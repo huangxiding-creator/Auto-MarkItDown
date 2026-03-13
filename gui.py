@@ -743,7 +743,7 @@ class AutoMarkItDownGUI:
             input_path = Path(self.input_dir.get())
 
             # Create custom converter with GUI callbacks
-            converter = GUIL converter(
+            converter = GUIConverter(
                 input_dir=input_path,
                 max_workers=self.thread_count.get(),
                 skip_existing=self.skip_existing.get(),
